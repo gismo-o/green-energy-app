@@ -1,0 +1,24 @@
+# Sanal Ortam Klasörleri
+.venv/
+venv/
+env/
+
+# Python Derleme Dosyaları  
+__pycache__/
+*.pyc
+
+# Büyük Veri Dosyaları
+data/*.csv
+data/raw/
+# data/*.parquet
+
+# Eski Model Dosyaları (Sadece JSON gidecek)
+models/*.pkl
+
+# İşletim Sistemi Dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE Dosyaları
+.vscode/
+.idea/

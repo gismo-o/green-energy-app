@@ -1,0 +1,4 @@
+XGBoost modelimizin en yüksek performansı göstermesi için en ideal hiperparametre kombinasyonunu bulmayı amaçladık.
+
+- **Optimize Edilen Model ve Parametreler:** `RandomizedSearchCV` kullanarak yüzlerce farklı ayar denedik. Zaman serisi verilerinde veri sızıntısını önlemek için `TimeSeriesSplit` validasyon yöntemini kullandık.
+- **Sonuçlar:** Optimizasyon sonucunda, modelimiz için en ideal `max_depth`, `learning_rate` ve `n_estimators` gibi değerler `{En İyi Parametreler: {'subsample': 0.7, 'n_estimators': 2000, 'max_depth': 4, 'learning_rate': 0.01, 'colsample_bytree': 0.8}}` olarak bulundu. Bu optimize edilmiş parametreler, modelin hem ezberlemesini (overfitting) engeller hem de test verisi üzerinde en düşük hata oranını (MAE) verir. Bu notebook'un çıktısı olan en iyi model, projenin final değerlendirmesi için kaydedilmiştir.
